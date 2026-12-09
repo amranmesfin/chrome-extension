@@ -1,0 +1,23 @@
+.rainbow {
+  font-weight: bold;
+  animation: rainbow 900ms;
+  animation-iteration-count: infinite;
+}
+
+@keyframes rainbow {
+  0% {
+    color: #7a1f3d;
+  }
+  25% {
+    color: #b0254f;
+  }
+  50% {
+    color: #ec6f9a;
+  }
+  75% {
+    color: #8e4585;
+  }
+  100% {
+    color: #7a1f3d;
+  }
+}
